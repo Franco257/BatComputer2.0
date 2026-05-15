@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Justice League</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Highlight per il gruppo Justice League */
+        .league-highlight {
+            background: rgba(0, 30, 45, 0.6);
+            border: 1px solid var(--arkham-blue);
+            border-left: 5px solid var(--arkham-blue);
+            margin-bottom: 40px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .league-highlight img {
+            max-width: 100%;
+            height: auto;
+            max-height: 500px;
+            border: 1px solid var(--arkham-blue);
+            box-shadow: 0 0 20px var(--arkham-glow);
+            margin-bottom: 20px;
+        }
+
+        .section-divider {
+            border-bottom: 2px solid var(--arkham-blue);
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: var(--arkham-blue);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        /* Dossier individuali */
+        .member-card-big {
+            background: rgba(0, 30, 45, 0.7);
+            border: 1px solid var(--arkham-blue);
+            border-left: 5px solid var(--arkham-blue);
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            transition: 0.4s ease;
+        }
+
+        .member-card-big:nth-child(even) {
+            flex-direction: row-reverse;
+            border-left: 1px solid var(--arkham-blue);
+            border-right: 5px solid var(--arkham-blue);
+        }
+
+        .member-card-big:hover {
+            background: rgba(0, 50, 70, 0.9);
+            box-shadow: 0 0 25px var(--arkham-glow);
+        }
+
+        .img-container {
+            flex: 0 0 40%;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+        }
+
+        .member-card-big img {
+            max-width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            border: 1px solid var(--arkham-blue);
+        }
+
+        .info-container {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .info-container h3 {
+            color: var(--arkham-blue);
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .power-level {
+            color: #ff3333;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        @media (max-width: 1024px) {
+            .member-card-big, .member-card-big:nth-child(even) { flex-direction: column; }
+            .img-container { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>SATELLITE_LINK: ACTIVE</div>
+            <div style="letter-spacing: 5px;">PROTOCOLLO_EXTRANORMALI</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="../gadgets/gadgets.html">> GADGETS</a>
+            <a href="../criminali/criminali.html">> NEMICI</a>
+            <a href="../bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="alleati-super.html" class="active">> J. LEAGUE</a>
+            <a href="../elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="../film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>JUSTICE LEAGUE</h1>
+
+            <div class="league-highlight">
+                <img src="img/justiceleague.jpg" alt="Justice League">
+                <p style="font-size: 1.2rem; color: var(--arkham-blue);">"Uniti per proteggere la Terra da minacce che nessun eroe potrebbe affrontare da solo."</p>
+            </div>
+
+            <h2 class="section-divider">DOSSIER METAHUMANS</h2>
+
+            <div class="member-list">
+                
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/superman.jpg" alt="Superman">
+                    </div>
+                    <div class="info-container">
+                        <span class="power-level">THREAT_LEVEL: ALPHA (GODLIKE)</span>
+                        <h3>SUPERMAN</h3>
+                        <p>Clark Kent / Kal-El: L'Uomo d'Acciaio. Dotato di forza, velocità e invulnerabilità quasi illimitate. Nonostante il suo immenso potere, la sua bussola morale lo rende il più grande alleato dell'umanità.</p>
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="info-container">
+                        <span class="power-level">THREAT_LEVEL: ALPHA</span>
+                        <h3>WONDER WOMAN</h3>
+                        <p>Diana di Themyscira: Principessa delle Amazzoni. Una guerriera leggendaria dotata di forza divina e armi mistiche. La sua esperienza millenaria in battaglia è fondamentale per la Lega.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/wonderwoman.jpg" alt="Wonder Woman">
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/flash.jpg" alt="Flash">
+                    </div>
+                    <div class="info-container">
+                        <span class="power-level">THREAT_LEVEL: BETA+</span>
+                        <h3>THE FLASH</h3>
+                        <p>Barry Allen: L'uomo più veloce del mondo. Grazie alla Speed Force, Flash può muoversi a velocità superiori a quella della luce, attraversare la materia e persino manipolare il tempo.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>LEAGUE_SYNC</h3>
+            <p>WATCHTOWER: ONLINE</p>
+            <p>METAS: MONITORATI</p>
+            <hr style="margin:10px 0; border:0.5px solid var(--arkham-blue);">
+            <h3>RESOURCES</h3>
+            <p>KRYPTONITE: SECURE</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> COLLEGAMENTO WATCHTOWER STABILITO... DATI SUI METAUMANI AGGIORNATI._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

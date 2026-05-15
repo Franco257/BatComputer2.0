@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Cinema Archive</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .era-divider {
+            border-bottom: 2px solid #e2b007; /* Colore oro per il cinema */
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: #e2b007;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px rgba(226, 176, 7, 0.5);
+        }
+
+        .movie-dossier {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+
+        .movie-card {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #e2b007;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .movie-card:hover {
+            box-shadow: 0 0 15px #e2b007;
+            transform: translateY(-2px);
+        }
+
+        .movie-img-container {
+            flex: 0 0 250px;
+            background: #000;
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .movie-info {
+            padding: 25px;
+            flex: 1;
+        }
+
+        .movie-info h3 {
+            color: #e2b007;
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .movie-year {
+            font-family: 'Courier New', monospace;
+            color: #fff;
+            background: rgba(226, 176, 7, 0.2);
+            padding: 2px 8px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .movie-info p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #ccc;
+        }
+
+        @media (max-width: 800px) {
+            .movie-card { flex-direction: column; }
+            .movie-img-container { width: 100%; }
+            .movie-card img { height: auto; }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>FILE_TYPE: MOTION_PICTURES</div>
+            <div style="letter-spacing: 5px;">ARCHIVIO_CINEMATOGRAFICO</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="../gadgets/gadgets.html">> GADGETS</a>
+            <a href="../criminali/criminali.html">> NEMICI</a>
+            <a href="../bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="../alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="../elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="film.html" class="active">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>BATMAN SUL GRANDE SCHERMO</h1>
+
+            <h2 class="era-divider">1989 - 1997: L'ERA BURTON/SCHUMACHER</h2>
+            <div class="movie-dossier">
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batma1989.jpg" alt="Batman 1989"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN</h3>
+                        <span class="movie-year">1989</span>
+                        <p>Diretto da Tim Burton. Michael Keaton interpreta un Batman cupo che affronta il Joker di Jack Nicholson in una Gotham gotica e senza tempo.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batman1992.jpg" alt="Batman Returns"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN - IL RITORNO</h3>
+                        <span class="movie-year">1992</span>
+                        <p>Burton esplora il lato più bizzarro di Gotham introducendo il Pinguino e Catwoman in un'atmosfera natalizia e distorta.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batman-forever.jpg" alt="Batman Forever"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN FOREVER</h3>
+                        <span class="movie-year">1995</span>
+                        <p>Joel Schumacher porta il colore e lo stile pop. Val Kilmer affronta Due Facce e l'Enigmista con l'aiuto del primo Robin.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batman-robin.jpg" alt="Batman & Robin"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN & ROBIN</h3>
+                        <span class="movie-year">1997</span>
+                        <p>George Clooney indossa il mantello in un'avventura corale contro Mr. Freeze e Poison Ivy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="era-divider">2005 - 2012: LA TRILOGIA DEL CAVALIERE OSCURO</h2>
+            <div class="movie-dossier">
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batmanbegins.jpg" alt="Batman Begins"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN BEGINS</h3>
+                        <span class="movie-year">2005</span>
+                        <p>Christopher Nolan reinventa il mito con realismo. Christian Bale mostra l'addestramento di Bruce Wayne e la nascita della leggenda.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/ilcavaliereoscuro.jpg" alt="The Dark Knight"></div>
+                    <div class="movie-info">
+                        <h3>IL CAVALIERE OSCURO</h3>
+                        <span class="movie-year">2008</span>
+                        <p>Considerato un capolavoro del genere. Lo scontro ideologico tra Batman e il Joker di Heath Ledger ridefinisce il cinema dei supereroi.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/ilcavaliereoscuroilritorno.jpg" alt="The Dark Knight Rises"></div>
+                    <div class="movie-info">
+                        <h3>IL CAVALIERE OSCURO - IL RITORNO</h3>
+                        <span class="movie-year">2012</span>
+                        <p>La conclusione epica della saga. Un Batman spezzato deve ritrovare la forza per salvare Gotham dal piano di Bane.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="era-divider">2016 - OGGI: NUOVE VISIONI</h2>
+            <div class="movie-dossier">
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/batmanvssuperman.jpg" alt="BvS"></div>
+                    <div class="movie-info">
+                        <h3>BATMAN V SUPERMAN</h3>
+                        <span class="movie-year">2016</span>
+                        <p>Ben Affleck interpreta un Batman veterano e brutale che si scontra con il Figlio di Krypton in una battaglia senza precedenti.</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-img-container"><img src="img/thebatman.jpg" alt="The Batman"></div>
+                    <div class="movie-info">
+                        <h3>THE BATMAN</h3>
+                        <span class="movie-year">2022</span>
+                        <p>Robert Pattinson in una versione noir e investigativa. Un giovane Bruce Wayne affronta la corruzione di Gotham e i giochi mentali dell'Enigmista.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>FILM_STATS</h3>
+            <p>REBOOTS: 3</p>
+            <p>DIRECTORS: 5</p>
+            <p>OSCARS: WINNER</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> ARCHIVIO STORICO MULTIMEDIALE COMPLETATO... TUTTI I PERIODI SINCRONIZZATI._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

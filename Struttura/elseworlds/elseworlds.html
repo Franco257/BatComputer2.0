@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Elseworlds</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .section-header {
+            border-bottom: 2px solid #ff00ff; /* Colore diverso per indicare realtà alternative */
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: #ff00ff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+            text-shadow: 0 0 10px #ff00ff;
+        }
+
+        .multiverse-dossier {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .elseworlds-card {
+            background: rgba(30, 0, 30, 0.6);
+            border: 1px solid #ff00ff;
+            border-left: 5px solid #ff00ff;
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            gap: 25px;
+            transition: 0.4s ease;
+        }
+
+        .elseworlds-card:nth-child(even) {
+            flex-direction: row-reverse;
+            border-left: 1px solid #ff00ff;
+            border-right: 5px solid #ff00ff;
+        }
+
+        .elseworlds-card:hover {
+            background: rgba(50, 0, 50, 0.8);
+            box-shadow: 0 0 20px #ff00ff;
+        }
+
+        .img-container {
+            flex: 0 0 35%;
+            display: flex;
+            justify-content: center;
+            background: #000;
+            padding: 10px;
+        }
+
+        .elseworlds-card img {
+            max-width: 100%;
+            height: auto;
+            max-height: 350px;
+            object-fit: contain;
+            border: 1px solid #ff00ff;
+        }
+
+        .info-container {
+            flex: 1;
+        }
+
+        .info-container h3 {
+            color: #ff00ff;
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .timeline-tag {
+            font-family: 'Courier New', monospace;
+            color: #00ffcc;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 1024px) {
+            .elseworlds-card, .elseworlds-card:nth-child(even) { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>MULTIVERSE_SCAN: ACTIVE</div>
+            <div style="letter-spacing: 5px; color: #ff00ff;">REALTÀ_ALTERNATIVE</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="../gadgets/gadgets.html">> GADGETS</a>
+            <a href="../criminali/criminali.html">> NEMICI</a>
+            <a href="../bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="../alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="elseworlds.html" class="active">> ELSEWORLDS</a>
+            <a href="../film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>ELSEWORLDS: VARIANTI TEMPORALI</h1>
+            <p style="border-left: 3px solid #ff00ff; padding-left: 15px; margin-bottom: 30px;">
+                ATTENZIONE: Analisi di linee temporali esterne alla continuity principale. Rilevate variazioni critiche nel modus operandi del soggetto.
+            </p>
+
+            <div class="multiverse-dossier">
+                
+                <div class="elseworlds-card">
+                    <div class="img-container">
+                        <img src="img/batma-di-frank-miller.jpg" alt="Batman Frank Miller">
+                    </div>
+                    <div class="info-container">
+                        <span class="timeline-tag">EARTH-31 // IL RITORNO DEL CAVALIERE OSCURO</span>
+                        <h3>THE DARK KNIGHT RETURNS</h3>
+                        <p>In un futuro distopico, un Bruce Wayne invecchiato e cinico torna a indossare il mantello per ripulire una Gotham fuori controllo, arrivando allo scontro finale con Superman.</p>
+                    </div>
+                </div>
+
+                <div class="elseworlds-card">
+                    <div class="info-container">
+                        <span class="timeline-tag">DARK MULTIVERSE // EARTH -22</span>
+                        <h3>IL BATMAN CHE RIDE</h3>
+                        <p>La peggiore combinazione possibile: la mente tattica di Batman fusa con la follia omicida del Joker. Una minaccia multiversale che ha distrutto il suo intero mondo.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/batman-che-ride.jpg" alt="Il Batman che ride">
+                    </div>
+                </div>
+
+                <div class="elseworlds-card">
+                    <div class="img-container">
+                        <img src="img/beyond.jpg" alt="Batman Beyond">
+                    </div>
+                    <div class="info-container">
+                        <span class="timeline-tag">TIMELINE: NEO-GOTHAM 2039</span>
+                        <h3>BATMAN BEYOND</h3>
+                        <p>Sotto la guida dell'anziano Bruce Wayne, il giovane Terry McGinnis indossa un'armatura iper-tecnologica per proteggere la metropoli del futuro.</p>
+                    </div>
+                </div>
+
+                <div class="elseworlds-card">
+                    <div class="info-container">
+                        <span class="timeline-tag">TIMELINE: VICTORIAN ERA 1889</span>
+                        <h3>GOTHAM BY GASLIGHT</h3>
+                        <p>In una Gotham vittoriana, Batman dà la caccia al famigerato Jack lo Squartatore in uno dei primi e più celebri racconti Elseworlds.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/gaslight.jpg" alt="Gotham by Gaslight">
+                    </div>
+                </div>
+
+                <div class="elseworlds-card">
+                    <div class="img-container">
+                        <img src="img/batman-vampiro.jpg" alt="Batman Vampiro">
+                    </div>
+                    <div class="info-container">
+                        <span class="timeline-tag">EARTH-43 // RED RAIN</span>
+                        <h3>IL CAVALIERE VAMPIRO</h3>
+                        <p>Dopo lo scontro con Dracula, Batman soccombe al vampirismo. Una lotta eterna per mantenere la sua umanità mentre dà la caccia ai non-morti di Gotham.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>MULTIVERSE_LOG</h3>
+            <p>ANOMALIES: DETECTED</p>
+            <p>STABILITY: LOW</p>
+            <hr style="margin:10px 0; border:0.5px solid #ff00ff;">
+            <p style="color: #ff00ff;">WARNING: DARK MULTIVERSE BREACH</p>
+        </aside>
+
+        <footer class="panel bat-footer" style="border-top: 1px solid #ff00ff;">
+            <div id="terminal" style="color: #ff00ff;">> SCANSIONE REALTÀ ALTERNATIVE COMPLETATA... DATI SALVATI._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

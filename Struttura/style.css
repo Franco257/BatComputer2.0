@@ -1,0 +1,333 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+    --bat-blue: #00ccff;
+    --bat-glow: rgba(0, 204, 255, 0.3);
+    --bat-bg: #01080b;
+    --panel-bg: rgba(0, 20, 30, 0.8);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--bat-bg);
+    color: var(--bat-blue);
+    font-family: 'Share Tech Mono', monospace;
+    height: 100vh;
+    overflow: hidden;
+    background-image: linear-gradient(var(--bat-glow) 1px, transparent 1px), linear-gradient(90deg, var(--bat-glow) 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+
+.bat-shell {
+    display: grid;
+    grid-template-columns: 250px 1fr 300px;
+    grid-template-rows: 70px 1fr 60px;
+    gap: 15px;
+    height: 100vh;
+    padding: 15px;
+}
+
+.panel {
+    background: var(--panel-bg);
+    border: 1px solid var(--bat-blue);
+    position: relative;
+    clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+    padding: 20px;
+    box-shadow: inset 0 0 15px rgba(0, 204, 255, 0.1);
+}
+
+.main-scroll {
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--bat-blue) transparent;
+}
+
+.bat-header { grid-column: 1 / 4; display: flex; justify-content: space-between; align-items: center; }
+.bat-footer { grid-column: 1 / 4; display: flex; align-items: center; font-size: 0.9rem; }
+
+.nav-panel a {
+    display: block;
+    color: var(--bat-blue);
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid transparent;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+.nav-panel a:hover, .nav-panel a.active {
+    background: var(--bat-blue);
+    color: black;
+    box-shadow: 0 0 10px var(--bat-blue);
+}
+
+.scanline {
+    position: fixed; top: 0; width: 100%; height: 2px;
+    background: rgba(0, 204, 255, 0.1); z-index: 100;
+    pointer-events: none; animation: scan 6s linear infinite;
+}
+@keyframes scan { 0% { top: 0; } 100% { top: 100%; } }
+
+/* Fix per le tue immagini originali */
+img { max-width: 100%; border: 1px solid var(--bat-blue); filter: brightness(0.8) contrast(1.2); }
+h1, h2, h3 { text-transform: uppercase; margin-bottom: 15px; letter-spacing: 2px; }
+p { line-height: 1.6; margin-bottom: 15px; }
+
+/* Mantengo le tue classi originali per non rompere il layout interno */
+.villain-card-big, .hero-card, .gadget-card, .universe-row {
+    border: 1px solid var(--bat-blue);
+    padding: 15px;
+    margin-bottom: 20px;
+    background: rgba(0,0,0,0.3);
+}
+
+/* --- SEZIONE SPECIALE PER ORIGINI.HTML --- */
+
+/* Contenitore Flex per affiancare testo e immagine */
+.pilastro-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px; /* Spazio tra testo e immagine */
+    margin-bottom: 40px; /* Spazio tra i capitoli */
+}
+
+/* Quando si usa la classe .reverse, scambia la posizione */
+.pilastro-flex.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Stile per il lato testo */
+.text-side {
+    flex: 1; /* Prende lo spazio disponibile */
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Stile per il lato immagine */
+.img-side {
+    flex: 0 0 45%; /* L'immagine prende il 45% fisso */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Regola specifica per le immagini all'interno dei contenitori */
+.pilastro-flex img {
+    max-width: 100%;
+    border: 1px solid var(--bat-blue);
+    filter: brightness(0.7) contrast(1.2) cyan;
+    box-shadow: 0 0 10px rgba(0, 204, 255, 0.2);
+    /* Sizing per rendere le immagini modulari */
+    aspect-ratio: 1/1; /* Impone un rapporto 1:1 (quadrato) per uniformità */
+    object-fit: cover; /* Ritaglia l'immagine per riempire il quadrato */
+}
+
+/* Stile per la sezione finale centrata */
+.centered-section {
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+    background: rgba(0, 15, 25, 0.5); /* Sfondo leggermente più scuro */
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 95% 100%, 0 100%);
+}
+
+.centered-section img {
+    aspect-ratio: auto; /* Ripristina il rapporto originale per il logo */
+    object-fit: contain;
+}
+
+/* --- SEZIONE SPECIALE PER GADGETS.HTML --- */
+
+.gadgets-grid-dossier {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.gadget-card-dossier {
+    background: rgba(0, 30, 45, 0.6);
+    border: 1px solid var(--arkham-blue);
+    border-left: 4px solid var(--arkham-blue);
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.gadget-card-dossier:hover {
+    background: rgba(0, 50, 70, 0.8);
+    box-shadow: 0 0 15px var(--arkham-glow);
+    transform: translateY(-5px);
+}
+
+.gadget-card-dossier img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Assicura che tutte le immagini abbiano la stessa dimensione */
+    border-bottom: 1px solid var(--arkham-blue);
+    filter: brightness(0.8) contrast(1.1);
+}
+
+.gadget-info {
+    padding: 15px;
+}
+
+.gadget-info h3 {
+    color: var(--arkham-blue);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.gadget-info p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #a0dceb;
+}
+
+/* SCHERMATA LOGIN */
+#bat-login-screen {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, #00151a 0%, #000 100%);
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: rgba(0, 20, 30, 0.95);
+    padding: 50px;
+    border: 1px solid var(--arkham-blue);
+    box-shadow: 0 0 50px rgba(0, 204, 255, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+.login-box h2 {
+    color: var(--arkham-blue);
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--arkham-blue);
+    color: var(--arkham-blue);
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: var(--arkham-blue);
+    color: #000;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+#login-msg {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    height: 20px;
+}
+
+/* Animazione Errore */
+.shake {
+    animation: shakeAnim 0.4s;
+}
+
+@keyframes shakeAnim {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN - PROTOCOLLO MOBILE
+   ============================================================ */
+
+@media (max-width: 1024px) {
+    /* Per Tablet: stringiamo le colonne laterali */
+    .bat-shell {
+        grid-template-columns: 200px 1fr 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Per Smartphone: smontiamo la griglia e mettiamo tutto in verticale */
+    .bat-shell {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        overflow-y: auto;
+        padding: 10px;
+    }
+
+    body {
+        overflow: auto; /* Permette lo scorrimento della pagina intera */
+    }
+
+    /* Header: riduciamo il testo */
+    .bat-header {
+        font-size: 0.8rem;
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    /* Menu di navigazione: lo rendiamo orizzontale e scorrevole */
+    .nav-panel {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        white-space: nowrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-panel h3 {
+        display: none; /* Nascondiamo il titolo "DATABASE" su mobile */
+    }
+
+    .nav-panel a {
+        font-size: 0.7rem;
+        border-bottom: none;
+        border-right: 1px solid var(--bat-blue);
+        padding-right: 10px;
+    }
+
+    /* Contenuto principale: deve occupare tutto lo spazio */
+    .main-scroll {
+        min-height: 400px;
+    }
+
+    /* Sidebar (Biometria): la nascondiamo o la mettiamo in fondo */
+    aside.panel {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* Mettiamo i dati affiancati */
+        font-size: 0.8rem;
+    }
+
+    /* Footer: riduciamo il terminale */
+    .bat-footer {
+        font-size: 0.7rem;
+        text-align: center;
+    }
+
+    /* Login Box: la rendiamo più stretta per il telefono */
+    .login-box {
+        width: 90%;
+        padding: 20px;
+    }
+}

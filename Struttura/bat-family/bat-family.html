@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Bat-Family</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .section-divider {
+            border-bottom: 2px solid var(--arkham-blue);
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: var(--arkham-blue);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        .family-dossier {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .member-card-big {
+            background: rgba(0, 30, 45, 0.7);
+            border: 1px solid var(--arkham-blue);
+            border-left: 5px solid var(--arkham-blue);
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            transition: 0.4s ease;
+        }
+
+        .member-card-big:nth-child(even) {
+            flex-direction: row-reverse;
+            border-left: 1px solid var(--arkham-blue);
+            border-right: 5px solid var(--arkham-blue);
+        }
+
+        .member-card-big:hover {
+            background: rgba(0, 50, 70, 0.9);
+            box-shadow: 0 0 25px var(--arkham-glow);
+        }
+
+        .img-container {
+            flex: 0 0 40%;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+        }
+
+        .member-card-big img {
+            max-width: 100%;
+            height: auto;
+            max-height: 450px;
+            object-fit: contain;
+            border: 1px solid var(--arkham-blue);
+        }
+
+        .info-container {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .info-container h3 {
+            color: var(--arkham-blue);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .status-tag {
+            background: var(--arkham-blue);
+            color: black;
+            padding: 2px 8px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 1024px) {
+            .member-card-big, .member-card-big:nth-child(even) { flex-direction: column; }
+            .img-container { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>ACCESS: VERIFIED</div>
+            <div style="letter-spacing: 5px;">UNITÀ_OPERATIVE_ALLEATE</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="../gadgets/gadgets.html">> GADGETS</a>
+            <a href="../criminali/criminali.html">> NEMICI</a>
+            <a href="bat-family.html" class="active">> BAT-FAMILY</a>
+            <a href="../alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="../elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="../film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>LA BAT-FAMILY</h1>
+
+            <h2 class="section-divider">01. OPERATIVI SUL CAMPO</h2>
+            <div class="family-dossier">
+                
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/dick-grayson.jpg" alt="Nightwing">
+                    </div>
+                    <div class="info-container">
+                        <span class="status-tag">Il Primo Figlio</span>
+                        <h3>NIGHTWING</h3>
+                        <p>Dick Grayson: l'originale Robin. Dopo anni al fianco di Batman, ha forgiato la propria identità a Blüdhaven. È il collante che tiene unita la famiglia.</p>
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="info-container">
+                        <span class="status-tag">Intelligence & Azione</span>
+                        <h3>BATGIRL</h3>
+                        <p>Barbara Gordon: esperta di informatica e combattimento. Che sia sul campo o dietro uno schermo come Oracle, la sua guida è fondamentale.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/bat-girl.jpg" alt="Batgirl">
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/Red_hood.jpg" alt="Red Hood">
+                    </div>
+                    <div class="info-container">
+                        <span class="status-tag">Il Vigilante Letale</span>
+                        <h3>RED HOOD</h3>
+                        <p>Jason Todd: tornato dal mondo dei morti, Jason usa metodi più brutali. Il suo rapporto con Bruce è teso, ma la sua lealtà alla causa è indiscutibile.</p>
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="info-container">
+                        <span class="status-tag">Il Detective</span>
+                        <h3>RED ROBIN</h3>
+                        <p>Tim Drake: il miglior detective del gruppo. Tim ha dedotto l'identità di Batman da solo ed è la mente analitica della squadra.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/Red_Robin.jpg" alt="Red Robin">
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/damien.jpg" alt="Robin">
+                    </div>
+                    <div class="info-container">
+                        <span class="status-tag">Erede di Sangue</span>
+                        <h3>ROBIN</h3>
+                        <p>Damian Wayne: figlio biologico di Bruce e nipote di Ra's al Ghul. Addestrato dalla Lega delle Ombre, sta imparando il valore della giustizia sopra la vendetta.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-divider">02. SUPPORTO TATTICO E LOGISTICO</h2>
+            <div class="family-dossier">
+                <div class="member-card-big">
+                    <div class="img-container">
+                        <img src="img/Alfred_Pennyworth.jpg" alt="Alfred">
+                    </div>
+                    <div class="info-container">
+                        <span class="status-tag">Il Mentore</span>
+                        <h3>ALFRED PENNYWORTH</h3>
+                        <p>Più di un semplice maggiordomo: Alfred è il padre adottivo di Bruce, il medico da campo e l'anima della Bat-caverna.</p>
+                    </div>
+                </div>
+
+                <div class="member-card-big">
+                    <div class="info-container">
+                        <span class="status-tag">Tecnologia Waynetech</span>
+                        <h3>LUCIUS FOX</h3>
+                        <p>Il genio dietro l'equipaggiamento di Batman. Lucius gestisce la Wayne Enterprises e fornisce le risorse tecnologiche per la lotta al crimine.</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/Lucius_Fox.jpg" alt="Lucius Fox">
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>SQUAD_STATUS</h3>
+            <p>NIGHTWING: ATTIVO</p>
+            <p>ROBIN: IN MISSIONE</p>
+            <p>ORACLE: ONLINE</p>
+            <hr style="margin:10px 0; border:0.5px solid var(--arkham-blue);">
+            <h3>COMMS</h3>
+            <p>ENCRYPTION: MAX</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> ARCHIVIO BAT-FAMILY SINCRONIZZATO... TUTTI GLI AGENTI RILEVATI._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

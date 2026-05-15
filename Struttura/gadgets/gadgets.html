@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Gadgets & Veicoli</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Semplificazione Layout per Visibilità Massima */
+        
+        .main-scroll h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-header {
+            border-bottom: 2px solid var(--arkham-blue);
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: var(--arkham-blue);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        /* Layout Dossier Tecnico (Modularità) */
+        .technical-dossier {
+            display: grid;
+            grid-template-columns: 1fr; /* Una colonna di base */
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        /* Panel modulare per ogni gadget/veicolo */
+        .tech-panel {
+            background: rgba(0, 30, 45, 0.7);
+            border: 1px solid var(--arkham-blue);
+            border-left: 5px solid var(--arkham-blue);
+            display: flex; /* Affianca immagine e testo */
+            align-items: center;
+            padding: 20px;
+            gap: 25px;
+            transition: 0.3s ease;
+        }
+
+        .tech-panel:hover {
+            background: rgba(0, 50, 70, 0.9);
+            box-shadow: 0 0 20px var(--arkham-glow);
+            transform: scale(1.01);
+        }
+
+        .tech-img-container {
+            flex: 0 0 35%; /* L'immagine prende il 35% fisso */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            padding: 10px;
+        }
+
+        .tech-panel img {
+            max-width: 100%;
+            height: auto; /* Mantiene le proporzioni originali */
+            max-height: 250px; /* Altezza massima per uniformità */
+            display: block;
+            border: 1px solid var(--arkham-blue);
+            filter: brightness(0.8) contrast(1.1) cyan;
+            object-fit: contain; /* Assicura che l'intera immagine sia visibile */
+        }
+
+        .tech-info {
+            flex: 1; /* Il testo prende il resto dello spazio */
+        }
+
+        .tech-info h3 {
+            color: var(--arkham-blue);
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(0,204,255,0.3);
+            padding-bottom: 5px;
+        }
+
+        .tech-info p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #a0dceb;
+        }
+
+        /* Responsive per schermi più piccoli */
+        @media (max-width: 1024px) {
+            .tech-panel {
+                flex-direction: column;
+                text-align: center;
+            }
+            .tech-img-container {
+                flex: 1;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>SYS_STATUS: ONLINE</div>
+            <div style="letter-spacing: 5px;">ARCHIVI_WAYNETECH</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="gadgets.html" class="active">> GADGETS</a>
+            <a href="../criminali/criminali.html">> NEMICI</a>
+            <a href="../bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="../alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="../elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="../film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>SISTEMI TATTICI E MOBILI</h1>
+
+            <h2 class="section-header">01. EQUIPAGGIAMENTO PERSONALE</h2>
+            
+            <div class="technical-dossier">
+                
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/suit.jpg" alt="Bat-Suit Technical Diagram">
+                    </div>
+                    <div class="tech-info">
+                        <h3>BAT-SUIT MK-V</h3>
+                        <p>Armatura modulare avanzata con piastre in ceramica e titanio, mantello a memoria di forma per il volo planato e visori termici/multispettrali integrati nel cappuccio. Include interfaccia neurale per HUD tattico.</p>
+                    </div>
+                </div>
+
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/batarang.jpg" alt="Batarang">
+                    </div>
+                    <div class="tech-info">
+                        <h3>BATARANG</h3>
+                        <p>Strumento da lancio multiuso bilanciato elettronicamente. Versioni disponibili: sonda, esplosivo, e stordente.</p>
+                    </div>
+                </div>
+
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/Grapple_Gun.jpg" alt="Grapple Gun">
+                    </div>
+                    <div class="tech-info">
+                        <h3>GRAPPLE GUN</h3>
+                        <p>Dispositivo di ascesa rapida con cavo in monofilamento di acciaio e gancio magnetico per mobilità verticale.</p>
+                    </div>
+                </div>
+
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/mantello.jpg" alt="Mantello">
+                    </div>
+                    <div class="tech-info">
+                        <h3>MANTELLO TATTICO</h3>
+                        <p>Tessuto intelligente che si irrigidisce tramite impulsi elettrici per permettere la planata controllata.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-header">02. UNITÀ MOBILI (VEICOLI)</h2>
+            <div class="technical-dossier">
+                
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/batmobile.jpg" alt="Batmobile">
+                    </div>
+                    <div class="tech-info">
+                        <h3>BATMOBILE</h3>
+                        <p>Carro d'assalto urbano corazzato con motorizzazione a turbina e contromisure elettroniche avanzate.</p>
+                    </div>
+                </div>
+
+                <div class="tech-panel">
+                    <div class="tech-img-container">
+                        <img src="img/batwing.jpg" alt="Batwing">
+                    </div>
+                    <div class="tech-info">
+                        <h3>BATWING</h3>
+                        <p>Intercettore aereo stealth VTOL per il supporto aereo e il trasporto rapido globale.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>LOG_SISTEMA</h3>
+            <p>ASSET_LOAD: 100%</p>
+            <p>GARAGE: PRONTO</p>
+            <hr style="margin:10px 0; border:0.5px solid var(--arkham-blue);">
+            <h3>SISTEMA</h3>
+            <p>DIAGNOSTICA: OK</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> ARCHIVIO WAYNETECH AGGIORNATO... TUTTI I SISTEMI DI EQUIPAGGIAMENTO CARICATI CORRETTAMENTE._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

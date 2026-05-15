@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Rogues Gallery</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Semplificazione Layout per Visibilità e Categorizzazione */
+        
+        .main-scroll h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-divider {
+            border-bottom: 2px solid var(--arkham-blue);
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            color: var(--arkham-blue);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        /* Layout Schedario Orizzontale (Alternato) */
+        .technical-dossier {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px; /* Spazio enorme tra i criminali */
+            margin-top: 20px;
+        }
+
+        .villain-card-big {
+            background: rgba(0, 30, 45, 0.7);
+            border: 1px solid var(--arkham-blue);
+            border-left: 5px solid var(--arkham-blue);
+            display: flex; /* Mette immagine e testo affiancati */
+            align-items: center;
+            overflow: hidden;
+            transition: 0.4s ease;
+        }
+
+        /* Alternanza delle schede (immagine a destra/sinistra) */
+        .villain-card-big:nth-child(even) {
+            flex-direction: row-reverse;
+            border-left: 1px solid var(--arkham-blue);
+            border-right: 5px solid var(--arkham-blue);
+        }
+
+        .villain-card-big:hover {
+            background: rgba(0, 50, 70, 0.9);
+            box-shadow: 0 0 25px var(--arkham-glow);
+            transform: scale(1.02);
+        }
+
+        .tech-img-container {
+            flex: 0 0 45%; /* L'immagine prende il 45% fisso */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            padding: 10px;
+        }
+
+        .villain-card-big img {
+            max-width: 100%;
+            height: auto; /* Mantiene le proporzioni originali senza tagliare */
+            max-height: 400px; /* Altezza massima per non esagerare */
+            display: block;
+            border: 1px solid var(--arkham-blue);
+            filter: brightness(0.8) contrast(1.1) cyan;
+            object-fit: contain; /* Assicura che l'intera immagine sia visibile */
+        }
+
+        .villain-info-big {
+            flex: 1; /* Il testo prende l'altra metà */
+            padding: 40px; /* Spazio interno ampio per il testo */
+        }
+
+        .villain-info-big h3 {
+            color: var(--arkham-blue);
+            font-size: 2rem;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(0,204,255,0.3);
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .villain-info-big .alias-tag {
+            background: var(--arkham-blue);
+            color: black;
+            padding: 2px 10px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .villain-info-big p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #a0dceb;
+        }
+
+        @media (max-width: 1024px) {
+            .villain-card-big, .villain-card-big:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+            }
+            .tech-img-container {
+                flex: 1;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>THREAT_LEVEL: SEVERE</div>
+            <div style="letter-spacing: 5px;">SCHEDARIO_CRIMINALE_MASSIMO</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="../../index.html">> HOME</a>
+            <a href="../origini/origini.html">> ORIGINI</a>
+            <a href="../gadgets/gadgets.html">> GADGETS</a>
+            <a href="criminali.html" class="active">> NEMICI</a>
+            <a href="../bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="../alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="../elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="../film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>ROGUES GALLERY</h1>
+
+            <h2 class="section-divider">01. MINACCE ESTREME (CHAOS AGENTS)</h2>
+            
+            <div class="technical-dossier">
+                
+                <div class="villain-card-big">
+                    <div class="tech-img-container">
+                        <img src="img/joker.jpg" alt="Joker">
+                    </div>
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Pure Chaos Agent</span>
+                        <h3>JOKER</h3>
+                        <p>L'arcinemico definitivo. Un agente del caos puro senza un passato certo. Incarna l'anarchia contro l'ordine di Batman. Ogni sua azione è un rompicapo mortale.</p>
+                    </div>
+                </div>
+
+                <div class="villain-card-big">
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Double Psychosis</span>
+                        <h3>DUE FACCIE</h3>
+                        <p>Ex procuratore distrettuale di Gotham con la mente spezzata. La sua moneta a due facce decide la vita o la morte delle sue vittime.</p>
+                    </div>
+                    <div class="tech-img-container">
+                        <img src="img/face.jpg" alt="Due Facce">
+                    </div>
+                </div>
+
+                <div class="villain-card-big">
+                    <div class="tech-img-container">
+                        <img src="img/riddler.jpg" alt="Enigmista">
+                    </div>
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Genio degli Enigmi</span>
+                        <h3>L'ENIGMISTA</h3>
+                        <p>Ossessionato dal dimostrare la sua superiorità intellettuale. Edward Nygma sfida Batman con rompicapi complessi e trappole mortali.</p>
+                    </div>
+                </div>
+
+                <div class="villain-card-big">
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Testa del Demone</span>
+                        <h3>RA'S AL GHUL</h3>
+                        <p>Immortale leader della Lega delle Ombre. Mira a purificare la Terra dalla corruzione umana attraverso genocidi globali.</p>
+                    </div>
+                    <div class="tech-img-container">
+                        <img src="img/rasalghul.jpg" alt="Ra's al Ghul">
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-divider">02. CRIMINALITÀ ORGANIZZATA (GOTHAM UNDERCITY)</h2>
+            <div class="technical-dossier">
+                
+                <div class="villain-card-big">
+                    <div class="tech-img-container">
+                        <img src="img/catwoman.jpg" alt="Catwoman">
+                    </div>
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Skilled International Thief</span>
+                        <h3>CATWOMAN</h3>
+                        <p>Un'abile ladra ossessionata dai preziosi e dai felini. Selina non è una semplice criminale: le sue abilità acrobatiche la rendono un'avversaria letale.</p>
+                    </div>
+                </div>
+
+                <div class="villain-card-big">
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Boss del Crimine Organizzato</span>
+                        <h3>IL PINGUINO</h3>
+                        <p>Il signore del crimine di Gotham che gestisce l'Iceberg Lounge. Spieatato stratega con un arsenale di ombrelli tattici.</p>
+                    </div>
+                    <div class="tech-img-container">
+                        <img src="img/penguin.jpg" alt="Il Pinguino">
+                    </div>
+                </div>
+
+                <div class="villain-card-big">
+                    <div class="tech-img-container">
+                        <img src="img/HugoStrange.jpg" alt="Hugo Strange">
+                    </div>
+                    <div class="villain-info-big">
+                        <span class="alias-tag">Genio Psichiatra</span>
+                        <h3>HUGO STRANGE</h3>
+                        <p>Un genio della psichiatria e della biochimica ossessionato dall'Uomo Pipistrello. Uno dei primi a scoprire l'identità segreta.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>LOG_SISTEMA</h3>
+            <p>ASSET_LOAD: 100%</p>
+            <p>FREQUENZA_GCPD: ATTIVA</p>
+            <hr style="margin:10px 0; border:0.5px solid var(--arkham-blue);">
+            <h3>SATELLITE</h3>
+            <p>ARKHAM: MONITORATO</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> DIAGNOSTICA COMPLETATA... SCHEDARIO CRIMINALE AGGIORNATO E CATEGORIZZATO._</div>
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

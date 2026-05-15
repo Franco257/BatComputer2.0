@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bat-Computer | Home Terminal</title>
+    <link rel="stylesheet" href="Struttura/style.css">
+</head>
+<body>
+    <div id="bat-login-screen">
+        <div class="login-box">
+            <div class="scanline"></div>
+            <h2>SISTEMA DI SICUREZZA WAYNETECH</h2>
+            <p style="color: var(--arkham-blue); font-size: 0.7rem; margin-bottom: 10px; letter-spacing: 2px;">IDENTIFICAZIONE UTENTE RICHIESTA</p>
+            <input type="password" id="bat-pass" placeholder="PASSWORD_">
+            <button onclick="checkAccess()">ESEGUI LOGIN</button>
+            <p id="login-msg"></p>
+        </div>
+    </div>
+
+    <div class="scanline"></div>
+
+    <div class="bat-shell">
+        <header class="panel bat-header">
+            <div>SISTEMA: ONLINE</div>
+            <div style="letter-spacing: 5px;">BAT-COMPUTER_TERMINAL_v4.0</div>
+            <div id="bat-clock">00:00:00</div>
+        </header>
+
+        <nav class="panel nav-panel">
+            <h3>DATABASE</h3>
+            <a href="index.html" class="active">> HOME</a>
+            <a href="Struttura/origini/origini.html">> ORIGINI</a>
+            <a href="Struttura/gadgets/gadgets.html">> GADGETS</a>
+            <a href="Struttura/criminali/criminali.html">> NEMICI</a>
+            <a href="Struttura/bat-family/bat-family.html">> BAT-FAMILY</a>
+            <a href="Struttura/alleati-super/alleati-super.html">> J. LEAGUE</a>
+            <a href="Struttura/elseworlds/elseworlds.html">> ELSEWORLDS</a>
+            <a href="Struttura/film/film.html">> CINEMA</a>
+        </nav>
+
+        <main class="panel main-scroll">
+            <h1>BENVENUTO, SIGNORE</h1>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px;">
+                <div class="panel" style="background: rgba(0,204,255,0.05); border: 1px solid var(--arkham-blue); padding: 20px;">
+                    <h3>RIASSUNTO MISSIONE</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">
+                        Gotham City è attualmente sotto monitoraggio costante. 
+                        Le frequenze della GCPD indicano un aumento dell'attività nel settore 04. 
+                        Tutti i sistemi della Bat-Caverna sono a pieno regime.
+                    </p>
+                </div>
+
+                <div class="panel" style="background: rgba(0,204,255,0.05); border: 1px solid var(--arkham-blue); padding: 20px;">
+                    <h3>STATO INTEGRITÀ</h3>
+                    <ul style="list-style: none; font-size: 0.9rem; color: var(--arkham-blue);">
+                        <li>> BAT-SUIT: 100%</li>
+                        <li>> BATMOBILE: RIFORNITA</li>
+                        <li>> RETE SATELLITARE: ATTIVA</li>
+                        <li>> PROTOCOLLO ARKHAM: STABILE</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center; border: 1px dashed var(--arkham-blue); padding: 20px;">
+                <h3 style="margin-bottom: 10px;">ACCESSO RAPIDO DATABASE</h3>
+                <p>Selezionare una categoria dal menu laterale per analizzare i file crittografati.</p>
+            </div>
+        </main>
+
+        <aside class="panel">
+            <h3>BIO_MONITOR</h3>
+            <p>BATTITO: <span id="hr-val">--</span> BPM</p>
+            <p>STATO: OTTIMALE</p>
+            <hr style="margin:10px 0; border:0.5px solid var(--arkham-blue);">
+            <h3>SISTEMA</h3>
+            <p>CPU_LOAD: <span id="cpu-val">--</span>%</p>
+            <p>CONNESSIONE: CRIPTATA</p>
+        </aside>
+
+        <footer class="panel bat-footer">
+            <div id="terminal">> IN ATTESA DI INPUT..._</div>
+        </footer>
+    </div>
+
+    <script src="Struttura/script.js"></script>
+</body>
+</html>
